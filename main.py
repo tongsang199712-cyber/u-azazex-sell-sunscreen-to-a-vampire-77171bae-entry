@@ -1,3 +1,4 @@
+# One-line entry: a sales pitch for SPF 5000 to a vampire.
 # main.py — make.fun entry for "Sell Sunscreen to a Vampire"
 # (competition slug: u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 #
